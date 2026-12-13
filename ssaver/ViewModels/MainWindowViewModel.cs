@@ -8,6 +8,6 @@ public partial class MainWindowViewModel  : ViewModelBase
 
     public MainWindowViewModel()
     {
-        Current_page = new welcomeViewModel(this);
+        Current_page = new DoneViewModel();
     }
 }
